@@ -1,0 +1,68 @@
+import React from 'react'
+
+const MyProject = () => {
+  return (
+    <div>
+       <section id="projects" className="projects">
+        <h2>My Projects</h2>
+        <div className="project-grid">
+          <div className="project-card">
+            <img
+              src="https://img.freepik.com/free-photo/website-development-links-seo-webinar-cyberspace-concept_53876-124473.jpg?w=740"
+              alt="React Web App"
+            />
+            <h3>React Web App</h3>
+            <p>Modern responsive web app with smooth animations.</p>
+            <a
+              href="https://github.com/vimalkumawat2002/HOTEL---HAYATT"
+              className="project-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub
+            </a>
+          </div>
+
+          <div className="project-card">
+            <img
+              src="https://img.freepik.com/free-photo/flat-lay-desk-concept-with-computer-laptop_23-2148789086.jpg?w=740"
+              alt="Mobile App UI"
+            />
+            <h3>Mobile App UI</h3>
+            <p>Beautiful React Native app with dark mode support.</p>
+            <a
+              href="https://github.com/vimalkumawat2002"
+              className="project-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Project
+            </a>
+          </div>
+          <div className="project-card">
+      <img
+        src="data:image/jpeg;base64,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"
+        alt="Hotel Hayatt Project"
+      />
+      <h3>Hotel Hayatt Website</h3>
+      <p>
+        A luxury hotel booking web application built using HTML, CSS, JS, and
+        React — elegant design & responsive interface.
+      </p>
+      <a
+        href="https://github.com/vimalkumawat2002/HOTEL---HAYATT"
+        className="project-btn"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        🔗 View GitHub Repo
+      </a>
+    </div>
+
+        </div>
+      </section>
+    </div>
+  )
+}
+
+export default MyProject
